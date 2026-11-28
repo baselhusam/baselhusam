@@ -8,8 +8,8 @@
     "checkedAt": "2026-11-28T11:54:37.720Z"
   },
   "daily-hub:dockerhub": {
-    "total": 3071,
-    "checkedAt": "2026-11-28T11:54:38.320Z"
+    "total": 3085,
+    "checkedAt": "2026-11-28T22:54:33.300Z"
   },
   "daily-hub:ghcr": {
     "total": 283,
@@ -20,8 +20,8 @@
     "checkedAt": "2026-11-28T11:54:38.278Z"
   },
   "damj:dockerhub": {
-    "total": 305,
-    "checkedAt": "2026-11-28T11:54:37.761Z"
+    "total": 306,
+    "checkedAt": "2026-11-28T22:54:32.479Z"
   },
   "damj:pypi": {
     "total": 10645,
@@ -32,24 +32,24 @@
     "checkedAt": "2026-11-28T11:54:38.060Z"
   },
   "open-webui:dockerhub": {
-    "total": 4681,
-    "checkedAt": "2026-11-28T11:54:37.436Z"
+    "total": 4686,
+    "checkedAt": "2026-11-28T22:54:32.206Z"
   },
   "open-webui:ghcr": {
-    "total": 8606,
-    "checkedAt": "2026-11-28T11:54:38.361Z"
+    "total": 8672,
+    "checkedAt": "2026-11-28T22:54:33.427Z"
   },
   "open-webui:grafana": {
     "total": 202,
     "checkedAt": "2026-11-28T11:54:38.463Z"
   },
   "qdrant:dockerhub": {
-    "total": 4164,
-    "checkedAt": "2026-11-28T11:54:37.439Z"
+    "total": 4166,
+    "checkedAt": "2026-11-28T22:54:32.193Z"
   },
   "qdrant:ghcr": {
-    "total": 1530,
-    "checkedAt": "2026-11-28T11:54:38.552Z"
+    "total": 1538,
+    "checkedAt": "2026-11-28T22:54:33.448Z"
   },
   "qdrant:grafana": {
     "total": 1250,
