@@ -8,59 +8,59 @@
     "checkedAt": "2026-11-29T12:04:13.743Z"
   },
   "daily-hub:dockerhub": {
-    "total": 3100,
-    "checkedAt": "2026-11-29T12:04:13.802Z"
+    "total": 3111,
+    "checkedAt": "2026-11-30T13:51:32.800Z"
   },
   "daily-hub:ghcr": {
     "total": 283,
     "checkedAt": "2026-11-27T12:34:48.532Z"
   },
   "daily-hub:npm": {
-    "total": 4877,
-    "checkedAt": "2026-11-29T12:04:13.673Z"
+    "total": 4899,
+    "checkedAt": "2026-11-30T13:51:32.719Z"
   },
   "damj:dockerhub": {
     "total": 307,
     "checkedAt": "2026-11-29T12:04:13.656Z"
   },
   "damj:pypi": {
-    "total": 10651,
-    "checkedAt": "2026-11-29T12:04:13.549Z"
+    "total": 10661,
+    "checkedAt": "2026-11-30T13:51:31.859Z"
   },
   "icy-tower:npm": {
     "total": 1006,
     "checkedAt": "2026-11-28T11:54:38.060Z"
   },
   "open-webui:dockerhub": {
-    "total": 4711,
-    "checkedAt": "2026-11-29T12:04:13.198Z"
+    "total": 4719,
+    "checkedAt": "2026-11-30T13:51:31.525Z"
   },
   "open-webui:ghcr": {
-    "total": 8758,
-    "checkedAt": "2026-11-29T12:04:14.138Z"
+    "total": 8916,
+    "checkedAt": "2026-11-30T13:51:32.817Z"
   },
   "open-webui:grafana": {
-    "total": 203,
-    "checkedAt": "2026-11-29T12:04:14.243Z"
+    "total": 206,
+    "checkedAt": "2026-11-30T13:51:32.995Z"
   },
   "qdrant:dockerhub": {
-    "total": 4167,
-    "checkedAt": "2026-11-29T12:04:13.196Z"
+    "total": 4172,
+    "checkedAt": "2026-11-30T13:51:31.529Z"
   },
   "qdrant:ghcr": {
-    "total": 1556,
-    "checkedAt": "2026-11-29T12:04:14.142Z"
+    "total": 1598,
+    "checkedAt": "2026-11-30T13:51:32.780Z"
   },
   "qdrant:grafana": {
-    "total": 1251,
-    "checkedAt": "2026-11-29T12:04:14.243Z"
+    "total": 1254,
+    "checkedAt": "2026-11-30T13:51:32.940Z"
   },
   "streamlit-arabic:pypi": {
-    "total": 9821,
-    "checkedAt": "2026-11-29T12:04:13.561Z"
+    "total": 9839,
+    "checkedAt": "2026-11-30T13:51:31.853Z"
   },
   "visionstyle:pypi": {
-    "total": 1139,
-    "checkedAt": "2026-11-29T12:04:13.557Z"
+    "total": 1142,
+    "checkedAt": "2026-11-30T13:51:31.813Z"
   }
 }
