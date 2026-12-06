@@ -20,8 +20,8 @@
     "checkedAt": "2026-12-06T12:03:43.187Z"
   },
   "damj:dockerhub": {
-    "total": 327,
-    "checkedAt": "2026-12-06T12:03:43.023Z"
+    "total": 329,
+    "checkedAt": "2026-12-06T20:05:34.189Z"
   },
   "damj:pypi": {
     "total": 10723,
@@ -32,24 +32,24 @@
     "checkedAt": "2026-12-06T12:03:42.942Z"
   },
   "open-webui:dockerhub": {
-    "total": 5568,
-    "checkedAt": "2026-12-06T12:03:42.640Z"
+    "total": 5591,
+    "checkedAt": "2026-12-06T20:05:33.826Z"
   },
   "open-webui:ghcr": {
-    "total": 9862,
-    "checkedAt": "2026-12-06T12:03:43.126Z"
+    "total": 9907,
+    "checkedAt": "2026-12-06T20:05:34.567Z"
   },
   "open-webui:grafana": {
     "total": 216,
     "checkedAt": "2026-12-05T12:06:11.980Z"
   },
   "qdrant:dockerhub": {
-    "total": 4323,
-    "checkedAt": "2026-12-06T12:03:42.644Z"
+    "total": 4346,
+    "checkedAt": "2026-12-06T20:05:34.106Z"
   },
   "qdrant:ghcr": {
-    "total": 1806,
-    "checkedAt": "2026-12-06T12:03:43.180Z"
+    "total": 1812,
+    "checkedAt": "2026-12-06T20:05:34.906Z"
   },
   "qdrant:grafana": {
     "total": 1267,
