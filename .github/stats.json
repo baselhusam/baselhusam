@@ -4,63 +4,63 @@
     "checkedAt": "2026-11-12T22:40:00.000Z"
   },
   "cvfuzz:pypi": {
-    "total": 804,
-    "checkedAt": "2026-12-08T14:34:41.350Z"
+    "total": 807,
+    "checkedAt": "2026-12-09T16:54:24.810Z"
   },
   "daily-hub:dockerhub": {
-    "total": 3292,
-    "checkedAt": "2026-12-08T14:34:47.678Z"
+    "total": 3318,
+    "checkedAt": "2026-12-09T16:54:25.206Z"
   },
   "daily-hub:ghcr": {
     "total": 346,
     "checkedAt": "2026-12-03T18:59:55.537Z"
   },
   "daily-hub:npm": {
-    "total": 4993,
-    "checkedAt": "2026-12-08T14:34:47.621Z"
+    "total": 5004,
+    "checkedAt": "2026-12-09T16:54:25.082Z"
   },
   "damj:dockerhub": {
     "total": 372,
     "checkedAt": "2026-12-08T14:34:41.432Z"
   },
   "damj:pypi": {
-    "total": 10727,
-    "checkedAt": "2026-12-08T14:34:41.389Z"
+    "total": 10729,
+    "checkedAt": "2026-12-09T16:54:24.854Z"
   },
   "icy-tower:npm": {
-    "total": 1033,
-    "checkedAt": "2026-12-08T14:34:41.597Z"
+    "total": 1039,
+    "checkedAt": "2026-12-09T16:54:24.799Z"
   },
   "open-webui:dockerhub": {
-    "total": 5762,
-    "checkedAt": "2026-12-08T14:34:41.033Z"
+    "total": 5782,
+    "checkedAt": "2026-12-09T16:54:24.480Z"
   },
   "open-webui:ghcr": {
-    "total": 10172,
-    "checkedAt": "2026-12-08T14:34:41.560Z"
+    "total": 10336,
+    "checkedAt": "2026-12-09T16:54:25.139Z"
   },
   "open-webui:grafana": {
-    "total": 218,
-    "checkedAt": "2026-12-08T14:34:41.676Z"
+    "total": 220,
+    "checkedAt": "2026-12-09T16:54:25.223Z"
   },
   "qdrant:dockerhub": {
-    "total": 4457,
-    "checkedAt": "2026-12-08T14:34:41.027Z"
+    "total": 4461,
+    "checkedAt": "2026-12-09T16:54:24.491Z"
   },
   "qdrant:ghcr": {
-    "total": 1860,
-    "checkedAt": "2026-12-08T14:34:41.513Z"
+    "total": 1892,
+    "checkedAt": "2026-12-09T16:54:25.007Z"
   },
   "qdrant:grafana": {
-    "total": 1268,
-    "checkedAt": "2026-12-07T13:39:59.839Z"
+    "total": 1270,
+    "checkedAt": "2026-12-09T16:54:25.126Z"
   },
   "streamlit-arabic:pypi": {
-    "total": 9912,
-    "checkedAt": "2026-12-08T14:34:41.337Z"
+    "total": 9919,
+    "checkedAt": "2026-12-09T16:54:24.973Z"
   },
   "visionstyle:pypi": {
-    "total": 1199,
-    "checkedAt": "2026-12-08T14:34:41.378Z"
+    "total": 1209,
+    "checkedAt": "2026-12-09T16:54:24.984Z"
   }
 }
