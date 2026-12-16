@@ -8,8 +8,8 @@
     "checkedAt": "2026-12-16T10:29:36.008Z"
   },
   "daily-hub:dockerhub": {
-    "total": 3387,
-    "checkedAt": "2026-12-15T23:18:27.213Z"
+    "total": 3388,
+    "checkedAt": "2026-12-16T20:31:34.388Z"
   },
   "daily-hub:ghcr": {
     "total": 350,
@@ -36,20 +36,20 @@
     "checkedAt": "2026-12-16T14:30:28.770Z"
   },
   "open-webui:ghcr": {
-    "total": 11409,
-    "checkedAt": "2026-12-16T14:30:32.999Z"
+    "total": 11447,
+    "checkedAt": "2026-12-16T20:31:33.764Z"
   },
   "open-webui:grafana": {
-    "total": 230,
-    "checkedAt": "2026-12-16T14:30:33.218Z"
+    "total": 231,
+    "checkedAt": "2026-12-16T20:31:34.147Z"
   },
   "qdrant:dockerhub": {
-    "total": 4545,
-    "checkedAt": "2026-12-16T14:30:28.768Z"
+    "total": 4550,
+    "checkedAt": "2026-12-16T20:31:33.027Z"
   },
   "qdrant:ghcr": {
-    "total": 2067,
-    "checkedAt": "2026-12-16T14:30:34.123Z"
+    "total": 2071,
+    "checkedAt": "2026-12-16T20:31:33.794Z"
   },
   "qdrant:grafana": {
     "total": 1280,
