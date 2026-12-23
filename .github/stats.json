@@ -4,12 +4,12 @@
     "checkedAt": "2026-11-12T22:40:00.000Z"
   },
   "cvfuzz:pypi": {
-    "total": 911,
-    "checkedAt": "2026-12-22T10:23:12.010Z"
+    "total": 924,
+    "checkedAt": "2026-12-23T10:15:49.329Z"
   },
   "daily-hub:dockerhub": {
-    "total": 3422,
-    "checkedAt": "2026-12-22T10:23:12.242Z"
+    "total": 3431,
+    "checkedAt": "2026-12-23T10:15:49.780Z"
   },
   "daily-hub:ghcr": {
     "total": 350,
@@ -24,43 +24,43 @@
     "checkedAt": "2026-12-22T10:23:12.181Z"
   },
   "damj:pypi": {
-    "total": 10941,
-    "checkedAt": "2026-12-22T10:23:12.059Z"
+    "total": 10953,
+    "checkedAt": "2026-12-23T10:15:49.261Z"
   },
   "icy-tower:npm": {
     "total": 1111,
     "checkedAt": "2026-12-21T10:44:47.678Z"
   },
   "open-webui:dockerhub": {
-    "total": 5921,
-    "checkedAt": "2026-12-22T10:23:11.526Z"
+    "total": 5924,
+    "checkedAt": "2026-12-23T10:15:48.981Z"
   },
   "open-webui:ghcr": {
-    "total": 12353,
-    "checkedAt": "2026-12-22T10:23:11.945Z"
+    "total": 12506,
+    "checkedAt": "2026-12-23T10:15:49.331Z"
   },
   "open-webui:grafana": {
-    "total": 242,
-    "checkedAt": "2026-12-22T10:23:12.061Z"
+    "total": 246,
+    "checkedAt": "2026-12-23T10:15:49.451Z"
   },
   "qdrant:dockerhub": {
-    "total": 4616,
-    "checkedAt": "2026-12-22T10:23:11.530Z"
+    "total": 4637,
+    "checkedAt": "2026-12-23T10:15:48.967Z"
   },
   "qdrant:ghcr": {
-    "total": 2241,
-    "checkedAt": "2026-12-22T10:23:11.923Z"
+    "total": 2263,
+    "checkedAt": "2026-12-23T10:15:49.317Z"
   },
   "qdrant:grafana": {
-    "total": 1292,
-    "checkedAt": "2026-12-22T10:23:12.041Z"
+    "total": 1296,
+    "checkedAt": "2026-12-23T10:15:49.478Z"
   },
   "streamlit-arabic:pypi": {
-    "total": 10089,
-    "checkedAt": "2026-12-22T10:23:12.051Z"
+    "total": 10106,
+    "checkedAt": "2026-12-23T10:15:49.325Z"
   },
   "visionstyle:pypi": {
-    "total": 1334,
-    "checkedAt": "2026-12-22T10:23:12.020Z"
+    "total": 1337,
+    "checkedAt": "2026-12-23T10:15:49.209Z"
   }
 }
